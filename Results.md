@@ -1,0 +1,1 @@
+![](https://github.com/ShauliTaragin/OOP_Ex3/blob/main/images/G1_Graph.png)

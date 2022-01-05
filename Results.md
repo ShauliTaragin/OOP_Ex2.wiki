@@ -1,7 +1,5 @@
 
-**For our enhanced explanation please visit our wiki page for this project.**
-
-These are our Results.
+***Notice the amount of moves, we only moved when needed and not every 10 milliseconds***
 
 |Case|Grade|Moves|
 |---------|---------|---------|

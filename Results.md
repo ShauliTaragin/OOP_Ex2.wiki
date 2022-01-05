@@ -1,5 +1,5 @@
 
-***Notice the amount of moves, we only moved when needed and not every 10 milliseconds***
+***Notice the amount of moves, we only moved when needed by properly using threads and not every 10 milliseconds***
 
 |Case|Grade|Moves|
 |---------|---------|---------|

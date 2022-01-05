@@ -9,7 +9,9 @@
 * **dijkstra_list -** Dictionary that every key is the node id and the value is list with the shortest weight of the
 path between this node to every other node. 
 * **client -** the client of the game.
+
 <br>
+
 **The Arena class functions:**
 1. **init -** Initialize the arena class from the info we got from the client.
 2. **update_pokemons_lst -** Update the arena.pokemon_lst with the given json from the client.

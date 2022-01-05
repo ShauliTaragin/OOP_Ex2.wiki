@@ -1,5 +1,5 @@
 
-###Arena class
+### Arena class
 
 **The Arena class holds:**
 * **pokemons_lst -**  The list that contains the pokemons.

@@ -1,4 +1,3 @@
-## Results
 
 **For our enhanced explanation please visit our wiki page for this project.**
 

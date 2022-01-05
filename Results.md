@@ -1,8 +1,8 @@
 ## Results
 
-#### For our enhanced explanation please visit our wiki page for this project.
+**For our enhanced explanation please visit our wiki page for this project.**
 
-These are our best Results.
+These are our Results.
 
 |Case|Grade|Moves|
 |---------|---------|---------|

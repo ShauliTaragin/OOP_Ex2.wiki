@@ -36,3 +36,14 @@ path between this node to every other node.
 5. **thread_function -** the thread that sleeps and activate the move method from the client.
 It is responsible for the movement of the nodes, and eating the pokemons.
 6. **run_game -** runs the game.
+
+<br>
+
+## UML
+
+![Screenshot](data/poke.png)
+
+| Our Unified Modeling Language representation |
+
+*Note*: We have subtracted all the graph and graph algo classes for which the implementation is identical to Ex3.
+You may find that full UML [Here](https://github.com/ShauliTaragin/OOP_Ex3#uml)
